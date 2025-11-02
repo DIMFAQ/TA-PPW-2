@@ -4,103 +4,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio Dimas Faqih Nur Aulia Rohman</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-
-    <header class="header">
-        <h1>Portofolio Dimas Faqih</h1>
-        <nav class="navigation">
-            <ul>
-                <li><a href="#about">Tentang Saya</a></li>
-                <li><a href="#hobi">Hobi</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-        </nav>
+    <header>
+        <div class="container">
+            <div class="logo">DimasFaqih</div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#projects">Proyek</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    
-    <div class="container">
-        
-        <aside class="sidebar">
-            
-            <div class="widget">
-                <h3>Keterampilan Teknis</h3>
-                <ul>
-                    <li>HTML5 & CSS3</li>
-                    <li>UI/UX Design (Figma)</li>
-                    <li>JavaScript (Dasar)</li>
-                    <li>Git & Version Control</li>
-                    <li>Desain Web Responsif</li>
-                </ul>
-            </div>
-            
-            <div class="widget">
-                <h3>Media Sosial</h3>
-                <ul>
-                    <li><a href="https://www.linkedin.com/in/dimas-faqih-nur-aulia-rohman-564437286/" target="_blank">LinkedIn</a></li>
-                    <li><a href="https://github.com/DIMFAQ" target="_blank">GitHub</a></li>
-                    <li><a href="https://www.instagram.com/dimasfaqiihh/" target="_blank">Instagram</a></li>
-                </ul>
-            </div>
-        </aside>
 
-        <main class="content">
-            
-            <section id="about" class="card">
+    <main>
+        <section id="hero">
+            <div class="container">
+                <h1>Halo, saya <span>Dimas Faqih Nur Aulia Rohman</span></h1>
+                <p class="subtitle">Mahasiswa Informatika | Web Developer & UI/UX Enthusiast</p>
+                <p>Selamat datang di portofolio pribadi saya. Saya suka membangun sistem dan desain antarmuka yang bermanfaat untuk pengguna.</p>
+                <br>
+                <a href="#projects" class="cta-button">Lihat Proyek Saya</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
                 <h2>Tentang Saya</h2>
-                
-                <img src="dimas.jpg" alt="Foto Profil Dimas Faqih" class="profile-pic">
-                
-                <p>Halo! Saya <strong>Dimas Faqih Nur Aulia Rohman</strong>. Saya seorang mahasiswa Teknik Informatika yang memiliki antusiasme tinggi pada bidang <strong>front-end development</strong>, khususnya pada <strong>UI/UX Design</strong>.</p>
-                <p>Saya percaya bahwa tampilan yang baik dan pengalaman pengguna yang intuitif adalah kunci dari sebuah aplikasi web yang sukses. Saat ini saya fokus mengasah kemampuan saya dalam menerjemahkan desain menjadi kode HTML & CSS yang bersih dan responsif.</p>
-            </section>
-            
-            <div class="content-row">
-                <section id="hobi" class="card card-half">
-                    <h2>Hobi Saya</h2>
-                    
-                    <article>
-                        <h3>Video Editing</h3>
-                        <p>Saya menikmati proses menyusun klip video, menambahkan transisi, dan color grading untuk menghasilkan cerita visual yang menarik.</p>
-                    </article>
-                    
-                    <article>
-                        <h3>Photo Editing</h3>
-                        <p>Selain video, saya juga suka mengedit foto, mulai dari retouching hingga manipulasi digital menggunakan Photoshop dan Figma.</p>
-                    </article>
-                </section>
-
-                <section id="contact" class="card card-half">
-                    <h2>Hubungi Saya</h2>
-                    <p>Silakan kirim pesan jika Anda tertarik untuk berkolaborasi.</p>
-                    
-                    <form action="#" method="POST" class="contact-form">
-                        <div>
-                            <label for="nama">Nama <span class="required">*</span></label>
-                            <input type="text" id="nama" name="nama" required>
-                        </div>
-                        
-                        <div>
-                            <label for="email">Email <span class="required">*</span></label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        
-                        <div>
-                            <label for="pesan">Pesan</label>
-                            <textarea id="pesan" name="pesan" rows="3" placeholder="Tuliskan pesan Anda..."></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn">Kirim Pesan</button>
-                    </form>
-                </section>
+                <p>
+                    Saya adalah mahasiswa <strong>Teknik Informatika Universitas Lampung</strong> yang memiliki ketertarikan dalam pengembangan web dan Internet of Things (IoT).
+                    Saya berpengalaman menggunakan berbagai teknologi seperti <strong>Laravel</strong>, <strong>ReactJS</strong>, dan <strong>MySQL</strong> untuk membangun sistem berbasis web yang interaktif dan efisien.
+                    Selain itu, saya juga aktif dalam organisasi dan proyek kolaboratif seperti <em>Gradien Programming Competition</em> dan <em>Samsung Innovation Campus</em>.
+                </p>
             </div>
-        </main>
-        
-    </div>
-    
-    <footer class="footer">
-        <p>&copy; 2025 Portofolio Dimas Faqih Nur Aulia Rohman.</p>
-    </footer>
+        </section>
 
+        <section id="projects">
+            <div class="container">
+                <h2>Proyek Unggulan</h2>
+                <div class="project-grid">
+                    
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>QRLab – Sistem Absensi Praktikum</h3>
+                            <p>Sistem absensi berbasis QR Code menggunakan Laravel & ReactJS. Dirancang untuk mempermudah presensi praktikum secara digital di Fakultas Teknik UNILA.</p>
+                            <a href="https://github.com/DIMFAQ/QRLab" target="_blank">Lihat di GitHub &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>Smart Aquarium IoT</h3>
+                            <p>Proyek Internet of Things yang memantau suhu dan kekeruhan air ikan menggunakan sensor DS18B20 & turbidity dengan NodeMCU dan Blynk.</p>
+                            <a href="#" target="_blank">Lihat Dokumentasi &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>Tracer Study & Alumni Network</h3>
+                            <p>Website berbasis Laravel + React untuk manajemen alumni dan lowongan kerja, dilengkapi dashboard analisis data alumni.</p>
+                            <a href="https://github.com/DIMFAQ" target="_blank">Lihat Repo &rarr;</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Hubungi Saya</h2>
+                <p>Punya proyek, kolaborasi, atau pertanyaan? Jangan ragu untuk menghubungi saya!</p>
+                
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Dimas Faqih Nur Aulia Rohman.</p>
+        </div>
+    </footer>
 </body>
 </html>
